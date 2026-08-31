@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Web設定ガイド — Coolol</title>
+  <meta name="description" content="Coolol Web Editorの開き方、各設定項目、適用コマンド・適用ファイルを使った反映方法を解説します。">
+  <link rel="canonical" href="https://coolol.nestware.jp/guide/">
+  <meta name="theme-color" content="#f7f7f4"><link rel="icon" href="/assets/coolol-icon.png"><link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav"><a class="brand" href="/"><img src="/assets/coolol-icon.png" alt=""><span>Coolol</span></a><nav class="nav-links"><a href="/">トップ</a><a href="/guide/">Web設定ガイド</a><a href="/privacy/">プライバシー</a><a href="/terms/">利用規約</a><a href="/support/">サポート</a><a class="nav-cta" href="https://discord.com/oauth2/authorize?client_id=1542049895077253220" target="_blank" rel="noopener">Discordに追加</a></nav><button class="menu-btn" type="button" aria-label="メニューを開く" aria-expanded="false"></button></div></header>
+<main>
+  <section class="page-hero"><div class="wrap"><div class="kicker">WEB EDITOR GUIDE</div><h1>Web設定の使い方。</h1><p>CoololはDiscordコマンドだけでも一部を設定できますが、Web Editorなら単語・ロール・リアクションを含む設定をまとめて変更できます。</p><div class="guide-nav"><a href="#open">Editorを開く</a><a href="#settings">設定項目</a><a href="#apply">設定を反映</a><a href="#faq">よくある質問</a></div></div></section>
+
+  <section class="section-tight"><div class="wrap">
+    <article class="content-card" id="open">
+      <p class="eyebrow">01 / OPEN</p><h2>まずWeb Editorを開きます。</h2>
+      <div class="notice notice-blue">サーバー設定用のWeb Editorを開くには、そのサーバーで「サーバーの管理」権限が必要です。</div>
+      <div class="step"><div class="step-num">1</div><div><h3>Discordでコマンドを実行</h3><p><code>/coolol settings</code> を実行して「Web Editorで設定」を押すか、<code>/coolol editor</code> を直接実行します。</p></div></div>
+      <div class="step"><div class="step-num">2</div><div><h3>発行されたEditorリンクを開く</h3><p>Botがあなた専用のEditorリンクを表示します。画面に有効期限が表示されるため、その時間内に編集してください。</p></div></div>
+      <div class="step"><div class="step-num">3</div><div><h3>左側から「Coolol」を選ぶ</h3><p>サーバーを確認して、設定一覧からCoololを開きます。ここにCoololが公開している設定項目がまとまっています。</p></div></div>
+      <figure class="guide-shot"><img src="/assets/coolol-editor.png" alt="Coolol Web Editorの設定画面"></figure>
+      <div class="notice">Editorリンク、適用コード、適用ファイルはサーバー設定を変更できる情報です。第三者に共有しないでください。</div>
+    </article>
+
+    <article class="content-card" id="settings">
+      <p class="eyebrow">02 / SETTINGS</p><h2>Coololで変更できる主な設定。</h2>
+      <div class="key-grid">
+        <div class="key-item"><strong>冷笑検知</strong><span>メッセージ内の登録済み冷笑単語を検知するかを切り替えます。</span></div>
+        <div class="key-item"><strong>検知リアクション</strong><span>検知したメッセージへ絵文字リアクションを付けるかを切り替えます。</span></div>
+        <div class="key-item"><strong>冷笑送信</strong><span>検知後の返信と、未検知メッセージへのランダム冷笑を送るかを設定します。</span></div>
+        <div class="key-item"><strong>ランダム冷笑確率</strong><span>未検知メッセージへBotがランダムに冷笑返信する確率を0〜100%で設定します。</span></div>
+        <div class="key-item"><strong>サーバー冷笑単語</strong><span>このサーバーだけで使う単語と説明を追加できます。最大200項目です。</span></div>
+        <div class="key-item"><strong>デフォルト単語</strong><span>標準で用意されている冷笑単語を使うかを切り替えます。</span></div>
+        <div class="key-item"><strong>検知チャンネル</strong><span>指定が空なら全チャンネルが対象。指定した場合はそのチャンネルだけを検知します。</span></div>
+        <div class="key-item"><strong>送信チャンネル</strong><span>返信・ランダム冷笑を送る場所を指定します。空なら検知対象内で送信します。</span></div>
+        <div class="key-item"><strong>除外チャンネル</strong><span>検知も返信もしないチャンネルを指定します。</span></div>
+        <div class="key-item"><strong>単語設定可能ロール</strong><span>サーバー管理者以外で <code>/coolol word add</code> を使えるロールを指定します。</span></div>
+        <div class="key-item"><strong>リアクション絵文字</strong><span>既定値は 😅。Unicode絵文字またはDiscordのカスタム絵文字表記を設定できます。</span></div>
+      </div>
+    </article>
+
+    <article class="content-card" id="apply">
+      <p class="eyebrow">03 / APPLY</p><h2>編集した設定をBotへ反映します。</h2>
+      <p>画面下部には「適用コマンドをコピー」と「適用ファイルをダウンロード」があります。どちらか一方を使います。</p>
+      <div class="step"><div class="step-num">A</div><div><h3>適用コマンドをコピーする方法</h3><p>「適用コマンドをコピー」を押し、Discordの同じサーバーでコピーされた <code>/apply code:...</code> を実行します。成功すると変更された設定項目がBotから返されます。</p></div></div>
+      <div class="step"><div class="step-num">B</div><div><h3>適用ファイルを使う方法</h3><p>「適用ファイルをダウンロード」を押し、Discordで <code>/apply file:</code> を実行してダウンロードした適用ファイルを添付します。</p></div></div>
+      <div class="notice notice-blue">同じEditorセッションから生成された設定は、Bot側の現行仕様では30分間繰り返し適用できます。古くなった場合は <code>/coolol editor</code> から新しいリンクを発行してください。</div>
+      <h3>元に戻したい場合</h3><p>まだBotへ適用していない編集内容なら、Editor下部の「元に戻す」で変更を戻せます。すでに適用した設定を戻す場合はEditorで以前の値に変更し、もう一度適用します。</p>
+    </article>
+
+    <article class="content-card">
+      <p class="eyebrow">USER SETTING</p><h2>自分だけCoololを回避する。</h2>
+      <p><code>/coolol bypass</code> では、自分のメッセージを冷笑検知・リアクション・返信・ポイント加算・ランダム冷笑の対象外にできます。期間は時間・日数・月数・永久から指定できます。期間を省略した場合はユーザー設定に保存されている値が使われます。</p>
+      <p>回避中にオプションなしで <code>/coolol bypass</code> を実行すると解除できます。</p>
+    </article>
+
+    <article class="content-card faq" id="faq">
+      <p class="eyebrow">FAQ</p><h2>よくある質問。</h2>
+      <details><summary>Web Editorを開けません。</summary><p>サーバー用Editorには「サーバーの管理」権限が必要です。権限があるのに開けない場合はEditor機能が一時的に利用できない可能性があります。</p></details>
+      <details><summary>設定を変えたのに反映されません。</summary><p>Web Editorで編集しただけではBot側の設定は変わりません。「適用コマンド」または「適用ファイル」を使ってDiscord上で反映してください。</p></details>
+      <details><summary>全チャンネルで検知したいです。</summary><p>「検知チャンネル」を空にしてください。除外したい場所だけ「除外チャンネル」に指定する使い方もできます。</p></details>
+      <details><summary>サーバー独自の単語だけを使えますか？</summary><p>可能です。「デフォルト単語を使用」を無効にして、サーバー冷笑単語を登録してください。</p></details>
+    </article>
+  </div></section>
+
+  <section class="final-cta"><div class="wrap"><div class="final-box"><h2>Coololを<br>試してみる。</h2><p>追加後はまず <code>/coolol settings</code> を実行すると、設定とWeb Editorへの入口を確認できます。</p><div class="actions"><a class="btn btn-dark" href="https://discord.com/oauth2/authorize?client_id=1542049895077253220" target="_blank" rel="noopener">Discordに追加 ↗</a></div></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><a class="brand" href="/"><img src="/assets/coolol-icon.png" alt=""><span>Coolol</span></a><p>Discord向け冷笑検知Bot。</p></div><div class="footer-links"><a href="/">トップ</a><a href="/support/">サポート</a><a href="/privacy/">プライバシーポリシー</a><a href="/terms/">利用規約</a></div></div><div class="footer-bottom"><span>© 2026 NestWare. Coolol.</span><span>Discord Inc.とは独立した第三者サービスです。</span></div></div></footer>
+<script src="/assets/site.js"></script>
+</body></html>

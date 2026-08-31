@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Coolol — Discordの冷笑検知Bot</title>
+  <meta name="description" content="CoololはDiscordの会話から登録された冷笑表現をリアルタイムに検知し、リアクション・返信・ランキングで楽しめるBotです。Web Editorからサーバーごとに設定できます。">
+  <link rel="canonical" href="https://coolol.nestware.jp/">
+  <meta property="og:title" content="Coolol — Discordの冷笑検知Bot">
+  <meta property="og:description" content="冷笑を見つける。設定はWebから。Discordサーバー向けの冷笑検知Bot。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://coolol.nestware.jp/">
+  <meta property="og:image" content="https://coolol.nestware.jp/assets/coolol-icon.png">
+  <meta name="theme-color" content="#11131b">
+  <link rel="icon" href="/assets/coolol-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="/assets/coolol-icon.png" alt=""><span>Coolol</span></a>
+    <nav class="nav-links" aria-label="メインナビゲーション">
+      <a href="/#features">機能</a>
+      <a href="/guide/">Web設定ガイド</a>
+      <a href="/privacy/">プライバシー</a>
+      <a href="/terms/">利用規約</a>
+      <a href="/support/">サポート</a>
+      <a class="nav-cta" href="https://discord.com/oauth2/authorize?client_id=1542049895077253220" target="_blank" rel="noopener">Discordに追加</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-label="メニューを開く" aria-expanded="false"></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Discord Bot by NestWare</p>
+          <h1>冷笑を<br><span>見つける。</span></h1>
+          <p class="hero-lead">会話の中にある登録済みの冷笑表現をリアルタイムで検知。リアクションしたり、返したり、ポイントにしたり。サーバーごとのノリに合わせて調整できます。</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://discord.com/oauth2/authorize?client_id=1542049895077253220" target="_blank" rel="noopener">Discordに追加 ↗</a>
+            <a class="btn btn-secondary" href="/guide/">使い方を見る</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-bubble">「うおw」 <strong>→ 検知 😅</strong></div>
+          <img class="hero-face" src="/assets/coolol-face.webp" alt="">
+          <div class="hero-note">Coololはメッセージ本文を冷笑表現の照合に使います。現行実装では本文そのものを永続保存しません。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">FEATURES</p>
+        <h2 class="section-title">ただ反応するだけじゃない。</h2>
+        <p class="section-lead">検知する場所も、返し方も、使う単語もサーバーごとに設定できます。必要なら自分だけCoololの対象外にすることもできます。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-a reveal"><div class="feature-icon">😅</div><h3>リアルタイム冷笑検知</h3><p>登録された単語がメッセージに含まれると検知。リアクションと返信を組み合わせて動かせます。</p><div class="mini">DETECTION / REACTION / REPLY</div></article>
+        <article class="feature-card feature-b reveal"><div class="feature-icon">⚙️</div><h3>サーバー別に細かく設定</h3><p>検知・送信チャンネル、除外チャンネル、返信確率、リアクション絵文字まで変更できます。</p><div class="mini">PER-SERVER SETTINGS</div></article>
+        <article class="feature-card feature-c reveal"><div class="feature-icon">📖</div><h3>冷笑単語帳</h3><p>標準語に加えてサーバー独自の冷笑単語と説明を登録。コマンドから単語帳として確認できます。</p><div class="mini">CUSTOM WORDS / WORD BOOK</div></article>
+        <article class="feature-card feature-d reveal"><div class="feature-icon">🏆</div><h3>冷笑ポイント</h3><p>検知された回数とBotから冷笑された回数を別々に記録。サーバー内・グローバルのランキングにできます。</p><div class="mini">CYNICISM POINTS / BOT CYNICISM</div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section demo-section">
+    <div class="wrap demo-layout">
+      <div class="reveal">
+        <p class="eyebrow">LIVE DETECTION</p>
+        <h2 class="section-title">いつもの会話で、そのまま動く。</h2>
+        <p class="section-lead">専用コマンドを打つ必要はありません。対象チャンネルのメッセージをCoololが確認し、登録された表現を見つけたときに反応します。</p>
+        <ul class="demo-points">
+          <li><span class="check">1</span><span>登録済みの冷笑表現をメッセージ内から検知</span></li>
+          <li><span class="check">2</span><span>設定した絵文字でリアクション</span></li>
+          <li><span class="check">3</span><span>冷笑返信とポイント加算</span></li>
+        </ul>
+      </div>
+      <figure class="demo-frame reveal">
+        <img src="/assets/coolol-detection.png" alt="DiscordでCoolol Botが『うおw』というメッセージを冷笑検知し返信している様子">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section editor-section">
+    <div class="wrap editor-layout">
+      <div class="reveal">
+        <p class="eyebrow">WEB EDITOR</p>
+        <h2 class="section-title">設定は、ブラウザでまとめて。</h2>
+        <p class="section-lead">サーバー管理者は <code>/coolol settings</code> または <code>/coolol editor</code> からWeb Editorを開けます。ON/OFF、単語、チャンネル、ロール、リアクションまで一画面で編集できます。</p>
+        <div class="editor-links">
+          <a class="btn btn-primary" href="/guide/">Web設定の使い方</a>
+          <a class="btn btn-secondary" href="/guide/#apply">反映方法を見る</a>
+        </div>
+      </div>
+      <figure class="editor-screen reveal">
+        <img src="/assets/coolol-editor.png" alt="Nestware Bot EditorでCoololのサーバー設定を編集している画面">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="privacy-card reveal">
+        <div class="privacy-copy">
+          <p class="eyebrow">PRIVACY</p>
+          <strong class="big">メッセージ本文は<br>保存しません。</strong>
+          <p>Coololは冷笑表現を検出するためにメッセージ本文をリアルタイムで処理します。現行実装では本文そのものを永続保存せず、ランキングに必要なユーザーID・表示名・ポイントなどを保存します。</p>
+          <div class="actions"><a class="btn btn-dark" href="/privacy/">プライバシーポリシー</a></div>
+        </div>
+        <div class="privacy-visual">
+          <div class="privacy-pill">
+            <div class="row"><span class="dot"></span>メッセージ本文 <span style="margin-left:auto;font-size:12px;color:#6875ff">永続保存なし</span></div>
+            <div class="row"><span class="dot"></span>冷笑ポイント <span style="margin-left:auto;font-size:12px;color:#6875ff">保存</span></div>
+            <div class="row"><span class="dot"></span>サーバー設定 <span style="margin-left:auto;font-size:12px;color:#6875ff">保存</span></div>
+            <div class="row"><span class="dot"></span>回避設定 <span style="margin-left:auto;font-size:12px;color:#6875ff">保存</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="wrap command-strip reveal">
+      <p class="eyebrow">COMMANDS</p>
+      <h2 style="margin:0;font-size:36px;letter-spacing:-.045em">よく使うコマンド。</h2>
+      <div class="command-grid">
+        <div class="command"><code>/coolol settings</code><p>設定ヘルプを表示。サーバー管理者向けのWeb Editorボタンもここから。</p></div>
+        <div class="command"><code>/coolol ranking</code><p>冷笑検知ポイント・Bot冷笑ポイントのランキングを表示。</p></div>
+        <div class="command"><code>/coolol bypass</code><p>自分への検知・リアクション・返信・ポイント加算を一定期間または永久に回避。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta">
+    <div class="wrap">
+      <div class="final-box reveal">
+        <h2>さて、誰が一番<br>冷笑してる？</h2>
+        <p>CoololをDiscordサーバーに追加して、まずはデフォルト設定のまま試せます。あとからWeb Editorでサーバーの雰囲気に合わせて変えられます。</p>
+        <div class="actions">
+          <a class="btn btn-dark" href="https://discord.com/oauth2/authorize?client_id=1542049895077253220" target="_blank" rel="noopener">Discordに追加 ↗</a>
+          <a class="btn btn-light" href="/guide/">導入後の設定を見る</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand"><a class="brand" href="/"><img src="/assets/coolol-icon.png" alt=""><span>Coolol</span></a><p>Discord向け冷笑検知Bot。NestWare / Xross Engineで運用されています。</p></div>
+      <div class="footer-links"><a href="/guide/">Web設定ガイド</a><a href="/support/">サポート</a><a href="/privacy/">プライバシーポリシー</a><a href="/terms/">利用規約</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 NestWare. Coolol.</span><span>CoololはDiscord Inc.の提供・運営・承認を受けたサービスではありません。</span></div>
+  </div>
+</footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>

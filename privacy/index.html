@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>プライバシーポリシー — Coolol</title>
+  <meta name="description" content="CoololがDiscord上で処理・保存するデータ、その利用目的、メッセージ本文の扱いについて説明します。">
+  <link rel="canonical" href="https://coolol.nestware.jp/privacy/">
+  <meta name="theme-color" content="#f7f7f4"><link rel="icon" href="/assets/coolol-icon.png"><link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav"><a class="brand" href="/"><img src="/assets/coolol-icon.png" alt=""><span>Coolol</span></a><nav class="nav-links"><a href="/">トップ</a><a href="/guide/">Web設定ガイド</a><a href="/privacy/">プライバシー</a><a href="/terms/">利用規約</a><a href="/support/">サポート</a><a class="nav-cta" href="https://discord.com/oauth2/authorize?client_id=1542049895077253220" target="_blank" rel="noopener">Discordに追加</a></nav><button class="menu-btn" type="button" aria-label="メニューを開く" aria-expanded="false"></button></div></header>
+<main>
+<section class="page-hero"><div class="wrap legal"><div class="kicker">PRIVACY POLICY</div><h1>プライバシーポリシー</h1><p>Coololがどのデータを何のために扱うのかを説明します。</p></div></section>
+<section class="section-tight"><div class="wrap legal"><article class="content-card">
+  <span class="meta">最終更新日: 2026年8月31日</span>
+  <p>本プライバシーポリシーは、NestWareが提供するDiscordアプリケーション「Coolol」（以下「本サービス」）における情報の取扱いについて定めるものです。</p>
+
+  <h2>1. 処理・取得する情報</h2>
+  <p>本サービスは、機能の提供に必要な範囲でDiscord APIから提供される情報を処理します。主に次の情報が含まれます。</p>
+  <ul>
+    <li>DiscordユーザーID、ユーザー名・サーバー内表示名</li>
+    <li>DiscordサーバーID、チャンネルID、ロールID</li>
+    <li>冷笑検知ポイントおよびBot冷笑ポイント</li>
+    <li>サーバーごとのCoolol設定（検知・送信の有効状態、確率、チャンネル、ロール、リアクション絵文字、独自単語と説明など）</li>
+    <li>ユーザーごとのCoolol回避設定、期間・単位、期間付き回避の終了時刻</li>
+    <li>冷笑表現を検知するために必要なメッセージ本文</li>
+  </ul>
+
+  <h2>2. メッセージ本文の扱い</h2>
+  <p>Coololは、メッセージに登録済みの冷笑表現が含まれているかを判定するため、対象チャンネルのメッセージ本文をリアルタイムに処理します。</p>
+  <div class="notice">現行のCoolol実装では、判定に使ったメッセージ本文そのものをCoololのデータストアへ永続保存しません。</div>
+  <p>検知結果に応じてポイントを加算する場合がありますが、保存されるのはユーザーID、表示名、サーバーごとのポイント数などであり、検知したメッセージ本文そのものではありません。</p>
+
+  <h2>3. 利用目的</h2>
+  <ul>
+    <li>冷笑表現の検知</li>
+    <li>リアクション・返信・ランダム冷笑の提供</li>
+    <li>冷笑ポイントの記録とランキング表示</li>
+    <li>サーバー独自の単語・チャンネル・ロールなどの設定管理</li>
+    <li>Coolol回避機能の提供</li>
+    <li>Web Editorから設定を編集・反映するための認証と設定処理</li>
+    <li>不具合の調査、サービスの安定運用、不正利用への対応</li>
+  </ul>
+
+  <h2>4. Web Editor</h2>
+  <p>サーバー管理者がWeb Editorを利用する際、本サービスは対象サーバーと利用者を確認し、編集対象の設定を安全に受け渡すためのセッション情報を処理します。設定の受け渡しには、署名されたデータや、構成によっては暗号化された添付データを利用する場合があります。</p>
+  <p>Editorリンク、適用コード、適用ファイルは設定変更に利用できるため、第三者へ共有しないでください。</p>
+
+  <h2>5. 保存期間</h2>
+  <p>メッセージ本文は前記のとおり永続保存しません。ポイント、サーバー設定、ユーザー設定などは、本サービスの機能提供・運用に必要な期間保存します。削除依頼を受けた場合、技術的・法的に保持が必要な情報を除き、確認のうえ対応します。</p>
+
+  <h2>6. 第三者への提供・共有</h2>
+  <p>本サービスは、ユーザーデータを販売しません。サービス提供に必要な範囲でDiscordのAPI・プラットフォームおよび運用に必要なインフラ上でデータが処理される場合があります。また、法令に基づく要請がある場合や、権利・安全を保護するために必要な場合は、必要な範囲で情報を開示することがあります。</p>
+
+  <h2>7. データの削除・問い合わせ</h2>
+  <p>自分に関連するCoololの保存データの削除を希望する場合や、本ポリシーについて質問がある場合は、<a href="/support/">Coololサポートページ</a>から案内される窓口をご利用ください。本人確認のため、DiscordユーザーIDや対象サーバーIDの提示をお願いする場合があります。</p>
+
+  <h2>8. セキュリティ</h2>
+  <p>本サービスは、アクセス権限の制御、署名された設定データの利用など、取り扱う情報に応じて合理的な安全管理措置を行います。ただし、インターネット上の通信や情報保存について完全な安全性を保証するものではありません。</p>
+
+  <h2>9. Discordとの関係</h2>
+  <p>CoololはDiscord Inc.が提供・運営・承認するサービスではありません。Discord自体における情報の取扱いについては、Discordの利用規約およびプライバシーポリシーが適用されます。</p>
+
+  <h2>10. 本ポリシーの変更</h2>
+  <p>機能の追加、法令・Discordのポリシー変更などに応じて、本ポリシーを変更する場合があります。重要な変更がある場合は、本ページの更新など合理的な方法で案内します。</p>
+
+  <h2>11. 運営者</h2>
+  <p>サービス名: Coolol<br>運営: NestWare<br>Web: <a href="https://coolol.nestware.jp/">coolol.nestware.jp</a></p>
+</article></div></section>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><a class="brand" href="/"><img src="/assets/coolol-icon.png" alt=""><span>Coolol</span></a><p>Discord向け冷笑検知Bot。</p></div><div class="footer-links"><a href="/">トップ</a><a href="/guide/">Web設定ガイド</a><a href="/support/">サポート</a><a href="/terms/">利用規約</a></div></div><div class="footer-bottom"><span>© 2026 NestWare. Coolol.</span><span>Discord Inc.とは独立した第三者サービスです。</span></div></div></footer>
+<script src="/assets/site.js"></script>
+</body></html>
