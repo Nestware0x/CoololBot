@@ -16,7 +16,7 @@
     <article class="content-card" id="open">
       <p class="eyebrow">01 / OPEN</p><h2>まずWeb Editorを開きます。</h2>
       <div class="notice notice-blue">サーバー設定用のWeb Editorを開くには、そのサーバーで「サーバーの管理」権限が必要です。</div>
-      <div class="step"><div class="step-num">1</div><div><h3>Discordでコマンドを実行</h3><p><code>/coolol settings</code> を実行して「Web Editorで設定」を押すか、<code>/coolol editor</code> を直接実行します。</p></div></div>
+      <div class="step"><div class="step-num">1</div><div><h3>Discordでコマンドを実行</h3><p><code>/coolol settings</code> を実行して「Web Editorで設定」を押すか、<code>/server-settings</code>（従来の <code>/editor</code> も利用可能）を実行します。</p></div></div>
       <div class="step"><div class="step-num">2</div><div><h3>発行されたEditorリンクを開く</h3><p>Botがあなた専用のEditorリンクを表示します。画面に有効期限が表示されるため、その時間内に編集してください。</p></div></div>
       <div class="step"><div class="step-num">3</div><div><h3>左側から「Coolol」を選ぶ</h3><p>サーバーを確認して、設定一覧からCoololを開きます。ここにCoololが公開している設定項目がまとまっています。</p></div></div>
       <figure class="guide-shot"><img src="/assets/coolol-editor.png" alt="Coolol Web Editorの設定画面"></figure>
@@ -36,6 +36,8 @@
         <div class="key-item"><strong>送信チャンネル</strong><span>返信・ランダム冷笑を送る場所を指定します。空なら検知対象内で送信します。</span></div>
         <div class="key-item"><strong>除外チャンネル</strong><span>検知も返信もしないチャンネルを指定します。</span></div>
         <div class="key-item"><strong>単語設定可能ロール</strong><span>サーバー管理者以外で <code>/coolol word add</code> を使えるロールを指定します。</span></div>
+        <div class="key-item"><strong>会話量タイミング調整</strong><span>会話が活発なほど検知・返信を控えます。初期値はOFFですが、本文を保存しない匿名件数学習は常時行います。</span></div>
+        <div class="key-item"><strong>一時停止と投票</strong><span>右クリックの「少し黙っててもらう」を即時実行できるロール、一般投票の必要人数、一時停止時間を設定します。</span></div>
         <div class="key-item"><strong>リアクション絵文字</strong><span>既定値は 😅。Unicode絵文字またはDiscordのカスタム絵文字表記を設定できます。</span></div>
       </div>
     </article>
@@ -45,7 +47,7 @@
       <p>画面下部には「適用コマンドをコピー」と「適用ファイルをダウンロード」があります。どちらか一方を使います。</p>
       <div class="step"><div class="step-num">A</div><div><h3>適用コマンドをコピーする方法</h3><p>「適用コマンドをコピー」を押し、Discordの同じサーバーでコピーされた <code>/apply code:...</code> を実行します。成功すると変更された設定項目がBotから返されます。</p></div></div>
       <div class="step"><div class="step-num">B</div><div><h3>適用ファイルを使う方法</h3><p>「適用ファイルをダウンロード」を押し、Discordで <code>/apply file:</code> を実行してダウンロードした適用ファイルを添付します。</p></div></div>
-      <div class="notice notice-blue">同じEditorセッションから生成された設定は、Bot側の現行仕様では30分間繰り返し適用できます。古くなった場合は <code>/coolol editor</code> から新しいリンクを発行してください。</div>
+      <div class="notice notice-blue">同じEditorセッションから生成された設定は、Bot側の現行仕様では30分間繰り返し適用できます。古くなった場合は <code>/server-settings</code> または <code>/editor</code> から新しいリンクを発行してください。</div>
       <h3>元に戻したい場合</h3><p>まだBotへ適用していない編集内容なら、Editor下部の「元に戻す」で変更を戻せます。すでに適用した設定を戻す場合はEditorで以前の値に変更し、もう一度適用します。</p>
     </article>
 

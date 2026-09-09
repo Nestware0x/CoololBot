@@ -58,13 +58,13 @@
       <div class="section-head reveal">
         <p class="eyebrow">FEATURES</p>
         <h2 class="section-title">ただ反応するだけじゃない。</h2>
-        <p class="section-lead">検知する場所も、返し方も、使う単語もサーバーごとに設定できます。必要なら自分だけCoololの対象外にすることもできます。</p>
+        <p class="section-lead">検知する場所も、返し方も、使う単語もサーバーごとに設定できます。初期状態は検知のみで、Botからの返信とランダム冷笑はOFFです。</p>
       </div>
       <div class="feature-grid">
         <article class="feature-card feature-a reveal"><div class="feature-icon">😅</div><h3>リアルタイム冷笑検知</h3><p>登録された単語がメッセージに含まれると検知。リアクションと返信を組み合わせて動かせます。</p><div class="mini">DETECTION / REACTION / REPLY</div></article>
         <article class="feature-card feature-b reveal"><div class="feature-icon">⚙️</div><h3>サーバー別に細かく設定</h3><p>検知・送信チャンネル、除外チャンネル、返信確率、リアクション絵文字まで変更できます。</p><div class="mini">PER-SERVER SETTINGS</div></article>
         <article class="feature-card feature-c reveal"><div class="feature-icon">📖</div><h3>冷笑単語帳</h3><p>標準語に加えてサーバー独自の冷笑単語と説明を登録。コマンドから単語帳として確認できます。</p><div class="mini">CUSTOM WORDS / WORD BOOK</div></article>
-        <article class="feature-card feature-d reveal"><div class="feature-icon">🏆</div><h3>冷笑ポイント</h3><p>検知された回数とBotから冷笑された回数を別々に記録。サーバー内・グローバルのランキングにできます。</p><div class="mini">CYNICISM POINTS / BOT CYNICISM</div></article>
+        <article class="feature-card feature-d reveal"><div class="feature-icon">🤫</div><h3>必要なときは少し静かに</h3><p>右クリックのアプリメニューから、モデレーター操作またはサーバーメンバーの投票で一時停止できます。</p><div class="mini">MODERATION / COMMUNITY VOTE</div></article>
       </div>
     </div>
   </section>
@@ -92,7 +92,7 @@
       <div class="reveal">
         <p class="eyebrow">WEB EDITOR</p>
         <h2 class="section-title">設定は、ブラウザでまとめて。</h2>
-        <p class="section-lead">サーバー管理者は <code>/coolol settings</code> または <code>/coolol editor</code> からWeb Editorを開けます。ON/OFF、単語、チャンネル、ロール、リアクションまで一画面で編集できます。</p>
+        <p class="section-lead">サーバー管理者は <code>/coolol settings</code> のボタン、<code>/server-settings</code> または <code>/editor</code> からWeb Editorを開けます。ON/OFF、単語、チャンネル、モデレーションロール、投票人数まで一画面で編集できます。</p>
         <div class="editor-links">
           <a class="btn btn-primary" href="/guide/">Web設定の使い方</a>
           <a class="btn btn-secondary" href="/guide/#apply">反映方法を見る</a>
@@ -110,7 +110,7 @@
         <div class="privacy-copy">
           <p class="eyebrow">PRIVACY</p>
           <strong class="big">メッセージ本文は<br>保存しません。</strong>
-          <p>Coololは冷笑表現を検出するためにメッセージ本文をリアルタイムで処理します。現行実装では本文そのものを永続保存せず、ランキングに必要なユーザーID・表示名・ポイントなどを保存します。</p>
+          <p>Coololは冷笑表現を検出するためにメッセージ本文をリアルタイムで処理します。本文そのものは永続保存しません。会話量の学習は匿名の件数だけを保存し、発言者IDは5分間の重複人数集計にだけ使って定期破棄します。</p>
           <div class="actions"><a class="btn btn-dark" href="/privacy/">プライバシーポリシー</a></div>
         </div>
         <div class="privacy-visual">
@@ -119,6 +119,7 @@
             <div class="row"><span class="dot"></span>冷笑ポイント <span style="margin-left:auto;font-size:12px;color:#6875ff">保存</span></div>
             <div class="row"><span class="dot"></span>サーバー設定 <span style="margin-left:auto;font-size:12px;color:#6875ff">保存</span></div>
             <div class="row"><span class="dot"></span>回避設定 <span style="margin-left:auto;font-size:12px;color:#6875ff">保存</span></div>
+            <div class="row"><span class="dot"></span>会話量の集計 <span style="margin-left:auto;font-size:12px;color:#6875ff">匿名件数のみ</span></div>
           </div>
         </div>
       </div>
@@ -133,6 +134,7 @@
         <div class="command"><code>/coolol settings</code><p>設定ヘルプを表示。サーバー管理者向けのWeb Editorボタンもここから。</p></div>
         <div class="command"><code>/coolol ranking</code><p>冷笑検知ポイント・Bot冷笑ポイントのランキングを表示。</p></div>
         <div class="command"><code>/coolol bypass</code><p>自分への検知・リアクション・返信・ポイント加算を一定期間または永久に回避。</p></div>
+        <div class="command"><code>/server-settings</code><p>サーバー全体の設定をWeb Editorで開く。</p></div>
       </div>
     </div>
   </section>
